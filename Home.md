@@ -1,6 +1,6 @@
 Questions for Kenny:
 
-1. In the beginning, the code of scraping prod_id could help me scrap some data but still, it had a disconnection issue:
+1. In the beginning, the code of scraping prod_id could help me scrap some data but still, it had a disconnection issue (As shown in the file Scraping data form ATDW - Final (Disconnection error).ipynb):
 
 ---------------------------------------------------------------------------
 RemoteDisconnected                        Traceback (most recent call last)
@@ -76,7 +76,10 @@ RemoteDisconnected                        Traceback (most recent call last)
 
 RemoteDisconnected: Remote end closed connection without response
 
-Question is what cause this disconnection issue?
+Question is what causes this disconnection issue?
 
 
-2. Now the code in 
+2. Since the disconnection error as shown above, my code doesn't work anymore and it gives me an empty list of product_id code. (As shown in the file Scraping data form ATDW - Final (after disconnection error).ipynb)
+Question: does it mean the server restricts this type of accessing its data?
+
+
